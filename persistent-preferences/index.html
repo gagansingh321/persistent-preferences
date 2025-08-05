@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Persistent Preferences</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="title">Welcome!</h1>
+
+  <label for="bg-color">Background Color:</label>
+  <input type="color" id="bg-color" onchange="updatePreferences()"><br><br>
+
+  <label for="font-size">Font Size:</label>
+  <input type="range" id="font-size" min="12" max="48" value="16" onchange="updatePreferences()"><br><br>
+
+  <button onclick="resetPreferences()">Reset Preferences</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
